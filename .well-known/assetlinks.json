@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.novara.social",
+        "sha256_cert_fingerprints": ["53:2F:F8:16:74:F5:E4:F6:41:A3:4B:9F:80:50:24:36:FF:CE:AB:41:80:C7:BB:B2:A5:95:53:03:D1:50:2A:47"]
+      }
+    }]
